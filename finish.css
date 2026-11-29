@@ -1,0 +1,82 @@
+@import url("https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 30px 20px;
+
+  font-family: "Nunito", sans-serif;
+  background: #f5e99b;
+  color: #35451c;
+}
+
+/* Victory heading */
+h1 {
+  font-family: "Fredoka", sans-serif;
+  font-size: 3.5rem;
+  font-weight: 700;
+  color: #527b24;
+  margin-bottom: 25px;
+  text-shadow: 2px 3px 0px #d4e69b;
+}
+
+/* Description */
+p {
+  max-width: 600px;
+  font-size: 1.15rem;
+  line-height: 1.7;
+  margin-bottom: 12px;
+  color: #53652e;
+  font-weight: 600;
+}
+
+/* Play Again button */
+button {
+  margin-top: 25px;
+  padding: 14px 38px;
+
+  font-family: "Fredoka", sans-serif;
+  font-size: 1.2rem;
+  font-weight: 600;
+
+  color: white;
+  background: #689b32;
+  border: 3px solid #456c20;
+  border-radius: 14px;
+
+  cursor: pointer;
+  box-shadow: 0 5px 0 #456c20;
+  transition: all 0.2s ease;
+}
+
+button:hover {
+  background: #7fb83e;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 0 #456c20;
+}
+
+button:active {
+  transform: translateY(3px);
+  box-shadow: 0 2px 0 #456c20;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 600px) {
+  h1 {
+    font-size: 2.5rem;
+  }
+
+  p {
+    font-size: 1rem;
+  }
+}
